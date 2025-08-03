@@ -1,12 +1,39 @@
-# React + Vite
+🚦 Traffic Signal Simulation (React)
+This project is a Traffic Light System Simulation built using React.js. It visually represents how traffic signals operate in a real-world scenario, cycling through North, South, East, and West directions. Each direction gets a green light for 20 seconds, followed by a yellow light for the last 5 seconds, and then switches to the next.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🛠️ Features
+🔁 Automatic Signal Switching every 20 seconds
 
-Currently, two official plugins are available:
+⏳ Countdown Timer below each signal
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚦 Proper light behavior:
 
-## Expanding the ESLint configuration
+Green → Yellow → Red
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+♻️ Full 4-direction rotation cycle (Direction 1 to 4)
+
+🧠 Built using React Hooks (useState, useEffect)
+
+ Project Structure
+
+ src/
+
+├── App.js         # Main logic for signal timing and rendering
+
+├── App.css        # Basic styling for traffic lights and layout
+
+└── index.js       # Entry point
+
+🚀 Getting Started
+
+Prerequisites--->
+
+Node.js and npm installed
+
+Installation------------->
+
+git clone https://github.com/ritikroshan10/traffic-lights.git
+
+cd traffic-signal-simulation
+npm install
+npm start
